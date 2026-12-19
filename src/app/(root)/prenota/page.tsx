@@ -21,12 +21,6 @@ export default function page() {
           />
           Chiama ora
         </a>
-        <a
-          href={`https://trattoriasanbernardo.plateform.app/welcome`}
-          className="btn-2l mt-xxl"
-        >
-          Prenota online
-        </a>
       </div>
       <div className={`${styles["image-content"]}`}>
         <iframe
